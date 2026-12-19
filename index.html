@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Batallas, cultura y comunidad. Reviví cada fecha, encontrá las fotos y sumate a la próxima."
+    />
+    <meta name="theme-color" content="#11120f" />
+    <title>Hotrack — Freestyle en la calle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#inicio" aria-label="Hotrack, inicio">
+        <img src="assets/hot-track-logo.png" alt="Hot Track" />
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="#archivo">Archivo</a>
+        <a href="#comunidad">El team</a>
+        <a href="#sponsors">Sponsors</a>
+        <a class="nav-cta" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-image" role="img" aria-label="Público encendido en una fecha de música en vivo"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="live-dot"></span> CULTURA HIP HOP</p>
+          <h1 class="hero-logo"><img src="assets/hot-track-logo.png" alt="Hot Track" /></h1>
+          <p class="hero-copy hero-slogan" aria-label="No hay corona sin sangre">
+            <span class="hero-slogan-top"><span class="hero-slogan-white">NO HAY</span> <span class="hero-slogan-orange">CORONA</span></span>
+            <span class="hero-slogan-bottom"><span class="hero-slogan-white">SIN</span> <span class="hero-slogan-red">SANGRE</span></span>
+          </p>
+          <a class="button button-lime" href="#archivo">VIVÍ LAS BATALLAS <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-footer">
+          <span>FREESTYLE · COMUNIDAD</span>
+          <span>CORDOBA, ARGENTINA <span class="crosshair">✳</span></span>
+        </div>
+        <span class="hero-index" aria-hidden="true">01 / 03</span>
+      </section>
+
+      <section class="intro section-wrap" id="comunidad">
+        <div class="section-kicker"><span>01</span> QUIÉNES SOMOS</div>
+        <div class="intro-copy">
+          <h2 class="intro-title">QUIÉNES<br /><span>SOMOS?</span></h2>
+          <div class="intro-aside">
+            <p class="intro-lead">Somos HOTRACK, una organización de freestyle de <strong>Alta Gracia, Córdoba.</strong></p>
+            <p>Impulsamos la cultura del rap, creamos espacios de encuentro y damos lugar a quienes tienen algo para decir.</p>
+            <p>Hacemos crecer la escena local y conectamos talentos.</p>
+            <div class="intro-manifesto">
+              <span class="intro-manifesto-kicker">ACÁ NADIE TIENE LA VICTORIA ASEGURADA</span>
+              <p>Esto es freestyle.<br />Esto es competencia.</p>
+              <strong>NO HAY CORONA SIN SANGRE.🔥</strong>
+            </div>
+            <a class="text-link" href="#contacto">CONOCÉ EL TEAM <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <!--
+        <div class="stats-row" aria-label="Nuestra comunidad">
+          <div><strong>01</strong><span>MICRÓFONO<br />ABIERTO</span></div>
+          <div><strong>100<span>%</span></strong><span>ENERGÍA<br />DE PLAZA</span></div>
+          <div><strong>∞</strong><span>BARRAS<br />POR SOLTAR</span></div>
+        </div>
+        -->
+      </section>
+
+      <section class="archive section-wrap" id="archivo">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker"><span>02</span> LO QUE PASÓ</div>
+            <h2>El archivo<span class="lime">.</span></h2>
+          </div>
+          <p>Revive el momento</p>
+        </div>
+        <div class="archive-tabs" role="tablist" aria-label="Tipos de archivo">
+          <button class="archive-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="hotrack-panel" data-tab="hotrack">Hotrack</button>
+          <button class="archive-tab" type="button" role="tab" aria-selected="false" aria-controls="coverages-panel" data-tab="coverages">Coberturas</button>
+        </div>
+        <div class="archive-panel is-active" id="hotrack-panel" role="tabpanel">
+        <div class="event-carousel" aria-label="Carrusel de fotos Hotrack">
+          <div class="event-grid">
+          <article class="event-card">
+            <a class="event-photo photo-eight" href="https://drive.google.com/drive/folders/141_c2Xe6_QSz2fm61FGyl4GLqyxOfaJ3?usp=drive_link" target="_blank" rel="noreferrer" aria-label="Abrir álbum Hotiva V2">
+              <span class="photo-tag">HOT SATIVA 2da Edicion</span>
+              <span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="photographer-link" href="https://www.instagram.com/palo_powell/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Palo Powell">PALO POWELL ↗</a>
+            <a class="photographer-link photographer-link-second" href="https://www.instagram.com/jebuu_m/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Jebuu M">JEBUU M ↗</a>
+            <div class="event-info"><div><span class="event-date">HOT SATIVA 2da Edicion</span><h3>Hot Sativa 2da Edicion<br />07/12/26</h3></div><a class="event-link" href="https://drive.google.com/drive/folders/141_c2Xe6_QSz2fm61FGyl4GLqyxOfaJ3?usp=drive_link" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="event-card">
+            <a class="event-photo photo-nine" href="https://photos.google.com/share/AF1QipMkzh4UfjLGAU0i7RgiCC0thxSKnWRw9nWyeIf92_ZB7PXwy0BmK0weKXEsEK9s_g?key=c2ZwbE9ibDk1RWZaYzNyQTdDLVlfNUNsWVFGdmNn" target="_blank" rel="noreferrer" aria-label="Abrir álbum Hotiva V2 del segundo fotógrafo">
+              <span class="photo-tag">HOT SATIVA 2da Edicion</span>
+              <span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="photographer-link" href="https://www.instagram.com/totorodriguezzz/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de @totorodriguezzz">TOTO RODRIGUEZ ↗</a>
+            <div class="event-info"><div><span class="event-date">HOT SATIVA 2da Edicion</span><h3>Hot Sativa 2da Edicion<br />07/12/26</h3></div><a class="event-link" href="https://photos.google.com/share/AF1QipMkzh4UfjLGAU0i7RgiCC0thxSKnWRw9nWyeIf92_ZB7PXwy0BmK0weKXEsEK9s_g?key=c2ZwbE9ibDk1RWZaYzNyQTdDLVlfNUNsWVFGdmNn" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="event-card">
+            <a class="event-photo photo-six" href="https://drive.google.com/drive/folders/1wjbJ9_9NrZoyPnV_JoVT6lh38nq802ef?usp=drive_link" target="_blank" rel="noreferrer" aria-label="Abrir álbum Hotrack del 6 de noviembre">
+              <span class="photo-tag">HOTRACK</span>
+              <span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="photographer-link" href="https://www.instagram.com/palo_powell/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Palo Powell">PALO POWELL ↗</a>
+            <a class="photographer-link photographer-link-second" href="https://www.instagram.com/jebuu_m/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Jebuu M">JEBUU M ↗</a>
+            <div class="event-info"><div><span class="event-date">FECHA 07 · 2026</span><h3>Hotrack<br />06/11/2026</h3></div><a class="event-link" href="https://drive.google.com/drive/folders/1wjbJ9_9NrZoyPnV_JoVT6lh38nq802ef?usp=drive_link" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="event-card">
+            <a class="event-photo photo-seven" href="https://drive.google.com/drive/folders/1LPsPvXTpoZQl2j7jyDV59misXHWwIv1R?usp=drive_link" target="_blank" rel="noreferrer" aria-label="Abrir álbum Hotiva del 11 de octubre">
+              <span class="photo-tag">HOT SATIVA 1era Edicion</span>
+              <span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="photographer-link" href="https://www.instagram.com/palo_powell/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Palo Powell">PALO POWELL ↗</a>
+            <a class="photographer-link photographer-link-second" href="https://www.instagram.com/jebuu_m/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Jebuu M">JEBUU M ↗</a>
+            <div class="event-info"><div><span class="event-date">FECHA 06 · 2026</span><h3>Hot Sativa 1era Edicion<br />11/10/2026</h3></div><a class="event-link" href="https://drive.google.com/drive/folders/1LPsPvXTpoZQl2j7jyDV59misXHWwIv1R?usp=drive_link" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="event-card">
+            <a class="event-photo photo-ten" href="assets/HotivaV1-93.jpg" target="_blank" rel="noreferrer" aria-label="Abrir foto de Hotiva V1 del 11 de octubre">
+              <span class="photo-tag">HOT SATIVA 1era Edicion</span>
+              <span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="photographer-link" href="https://www.instagram.com/totorodriguezzz/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Toto Rodriguez">TOTO RODRIGUEZ ↗</a>
+            <div class="event-info"><div><span class="event-date">HOT SATIVA 1era Edicion</span><h3>Hot Sativa 1era Edicion<br />11/10/2026</h3></div><a class="event-link" href="assets/HotivaV1-93.jpg" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="event-card">
+            <a class="event-photo photo-four" href="https://drive.google.com/drive/folders/1TgxFuAHMBf15gca_D3h5vyDy8fkCi-WG?usp=drive_link" target="_blank" rel="noreferrer" aria-label="Abrir álbum Hotrack del 4 de septiembre">
+              <span class="photo-tag">HOTRACK</span>
+              <span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="photographer-link" href="https://www.instagram.com/palo_powell/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Palo Powell">PALO POWELL ↗</a>
+            <a class="photographer-link photographer-link-second" href="https://www.instagram.com/jebuu_m/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Jebuu M">JEBUU M ↗</a>
+            <div class="event-info"><div><span class="event-date">FECHA 05 · 2026</span><h3>Hotrack<br />04/09/2026</h3></div><a class="event-link" href="https://drive.google.com/drive/folders/1TgxFuAHMBf15gca_D3h5vyDy8fkCi-WG?usp=drive_link" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="event-card">
+            <a class="event-photo photo-three" href="https://drive.google.com/drive/folders/1Gux5kW2PpY35o7kGym7OYry5inatbz8S?usp=drive_link" target="_blank" rel="noreferrer" aria-label="Abrir álbum Hotrack ft Anticops del 17 de julio">
+              <span class="photo-tag">HOTRACK FT ANTICOPS</span>
+              <span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="photographer-link" href="https://www.instagram.com/palo_powell/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Palo Powell">PALO POWELL ↗</a>
+            <a class="photographer-link photographer-link-second" href="https://www.instagram.com/jebuu_m/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Jebuu M">JEBUU M ↗</a>
+            <div class="event-info"><div><span class="event-date">FECHA 04 · 2026</span><h3>Hotrack ft Anticops<br />17/07/2026</h3></div><a class="event-link" href="https://drive.google.com/drive/folders/1Gux5kW2PpY35o7kGym7OYry5inatbz8S?usp=drive_link" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="event-card">
+            <a class="event-photo photo-two" href="https://drive.google.com/drive/u/0/folders/1uoopJ1nblqUTyWQTO3DTkrl74I8oSX-J" target="_blank" rel="noreferrer" aria-label="Abrir álbum Hotrack del 24 de junio">
+              <span class="photo-tag">HOTRACK</span>
+              <span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="photographer-link" href="https://www.instagram.com/palo_powell/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Palo Powell">PALO POWELL ↗</a>
+            <a class="photographer-link photographer-link-second" href="https://www.instagram.com/jebuu_m/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Jebuu M">JEBUU M ↗</a>
+            <div class="event-info"><div><span class="event-date">FECHA 03 · 2026</span><h3>Hotrack<br />24/06/2026</h3></div><a class="event-link" href="https://drive.google.com/drive/u/0/folders/1uoopJ1nblqUTyWQTO3DTkrl74I8oSX-J" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="event-card">
+            <a class="event-photo photo-one" href="https://drive.google.com/drive/folders/1TI8iAdXlaNMvDJ4uEtWRTrDGvCvnVkCQ?usp=drive_link" target="_blank" rel="noreferrer" aria-label="Abrir álbum Hotrack del 5 de junio">
+              <span class="photo-tag">HOTRACK</span>
+              <span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="photographer-link" href="https://www.instagram.com/palo_powell/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Palo Powell">PALO POWELL ↗</a>
+            <a class="photographer-link photographer-link-second" href="https://www.instagram.com/jebuu_m/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Jebuu M">JEBUU M ↗</a>
+            <div class="event-info"><div><span class="event-date">FECHA 02 · 2026</span><h3>Hotrack<br />05/06/2026</h3></div><a class="event-link" href="https://drive.google.com/drive/folders/1TI8iAdXlaNMvDJ4uEtWRTrDGvCvnVkCQ?usp=drive_link" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="event-card">
+            <a class="event-photo photo-five" href="https://drive.google.com/drive/folders/13SwMhCwNTUOYpRB_NX7oh_JpUBDqeiUn?usp=drive_link" target="_blank" rel="noreferrer" aria-label="Abrir álbum Hotrack del 15 de mayo">
+              <span class="photo-tag">HOTRACK</span>
+              <span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="photographer-link" href="https://www.instagram.com/palo_powell/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Palo Powell">PALO POWELL ↗</a>
+            <a class="photographer-link photographer-link-second" href="https://www.instagram.com/jebuu_m/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Jebuu M">JEBUU M ↗</a>
+            <div class="event-info"><div><span class="event-date">FECHA 01 · 2026</span><h3>Hotrack<br />15/05/2026</h3></div><a class="event-link" href="https://drive.google.com/drive/folders/13SwMhCwNTUOYpRB_NX7oh_JpUBDqeiUn?usp=drive_link" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+          </article>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-button carousel-prev" type="button" aria-label="Foto anterior">←</button>
+            <div class="carousel-status" aria-live="polite">01 / 03</div>
+            <button class="carousel-button carousel-next" type="button" aria-label="Foto siguiente">→</button>
+          </div>
+        </div>
+        </div>
+        <div class="archive-panel coverage-panel" id="coverages-panel" role="tabpanel" hidden>
+          <div class="event-carousel" aria-label="Carrusel de coberturas">
+            <div class="event-grid">
+              <article class="event-card">
+                <a class="event-photo coverage-photo-one" href="https://drive.google.com/drive/folders/1ktjH4JXinx68oMnm9ieayCg83oEjkURo?usp=drive_link" target="_blank" rel="noreferrer" aria-label="Abrir álbum de cobertura">
+                  <span class="photo-tag">COBERTURA</span>
+                  <span class="photo-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="photographer-link" href="https://www.instagram.com/palo_powell/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Palo Powell">PALO POWELL ↗</a>
+                <a class="photographer-link photographer-link-second" href="https://www.instagram.com/jebuu_m/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Jebuu M">JEBUU M ↗</a>
+                <div class="event-info"><div><span class="event-date">COBERTURA</span><h3>Cobertura ClandesLiga<br />2da Edición</h3></div><a class="event-link" href="https://drive.google.com/drive/folders/1ktjH4JXinx68oMnm9ieayCg83oEjkURo?usp=drive_link" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+              </article>
+              <article class="event-card">
+                <a class="event-photo coverage-photo-two" href="https://drive.google.com/drive/folders/1GcJAWrA6fUGfHAspzlNUtm-vz4KfWtmE?usp=drive_link" target="_blank" rel="noreferrer" aria-label="Abrir álbum de última cobertura">
+                  <span class="photo-tag">COBERTURA</span>
+                  <span class="photo-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="photographer-link" href="https://www.instagram.com/palo_powell/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Palo Powell">PALO POWELL ↗</a>
+                <a class="photographer-link photographer-link-second" href="https://www.instagram.com/jebuu_m/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram de Jebuu M">JEBUU M ↗</a>
+                <div class="event-info"><div><span class="event-date">COBERTURA</span><h3>Cobertura UnPunchline<br />1era Edición</h3></div><a class="event-link" href="https://drive.google.com/drive/folders/1GcJAWrA6fUGfHAspzlNUtm-vz4KfWtmE?usp=drive_link" target="_blank" rel="noreferrer">VER FOTOS <span aria-hidden="true">↗</span></a></div>
+              </article>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-button carousel-prev" type="button" aria-label="Cobertura anterior">←</button>
+              <div class="carousel-status" aria-live="polite">01 / 01</div>
+              <button class="carousel-button carousel-next" type="button" aria-label="Cobertura siguiente">→</button>
+            </div>
+          </div>
+        </div>
+        <p class="archive-note"><span class="lime">↗</span> ¿Tenés fotos de una fecha? <a href="#contacto">Compartilas con el team.</a></p>
+      </section>
+
+      <section class="next-date">
+        <div class="next-date-image" aria-hidden="true"></div>
+        <div class="next-date-content">
+          <div class="section-kicker"><span>03</span> PRÓXIMO ENCUENTRO</div>
+          <h2>Se viene otra fecha<br />Seguí nuestras redes para enterarte cuándo y dónde nos encontramos.</h2>
+          <a class="button button-lime" href="https://www.instagram.com/hotrack_/" target="_blank" rel="noreferrer">SEGUINOS EN INSTAGRAM <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="date-stamp">NOS VEMOS<br />EN LA PLAZA</span>
+      </section>
+
+      <section class="partners section-wrap" id="sponsors">
+        <div class="section-kicker"><span>04</span> QUIÉNES BANCAN LA CULTURA</div>
+        <div class="partners-content">
+          <h2>La cultura<br />se hace <span>en equipo.</span></h2>
+          <div class="sponsor-card">
+            <img src="assets/spicyclub-logo.png" alt="Spicy Club" />
+            <div class="sponsor-links">
+              <!-- Reemplaza estos textos por enlaces <a href="URL"> cuando tengas las direcciones. -->
+              <span><a href="https://spicyclub.com.ar/" target="_blank" rel="noreferrer">SITIO WEB</a> ↗</span>
+              <span><a href="https://www.instagram.com/spicyclub.ar/" target="_blank" rel="noreferrer">INSTAGRAM</a> ↗</span>
+            </div>
+          </div>
+          <div class="partners-action">
+            <p>Marcas, espacios y proyectos que creen en la escena. ¿Te gustaría ser parte de la próxima fecha?</p>
+            <a class="text-link" href="mailto:freiteshotrack@gmail.com">SUMATE COMO SPONSOR <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contacto">
+        <div class="section-wrap contact-wrap">
+          <div class="section-kicker"><span>05</span> TENÉS EL MIC</div>
+          <div class="contact-content">
+            <h2>¿Qué tenés<br />para <span>decir?</span></h2>
+            <div class="contact-options">
+              <a href="mailto:hola@hotrack.com?subject=Propuesta%20para%20Hotrack">
+                <span class="contact-label">IDEAS, FECHAS, COLABS</span>
+                <span class="contact-value">Tirá tu propuesta <span aria-hidden="true">↗</span></span>
+              </a>
+              <a href="mailto:freiteshotrack@gmail.com?subject=Contacto%20Hotrack">
+                <span class="contact-label">PRENSA Y CONTACTO</span>
+                <span class="contact-value">freiteshotrack@gmail.com <span aria-hidden="true">↗</span></span>
+              </a>
+              <a href="https://www.instagram.com/hotrack_/" target="_blank" rel="noreferrer">
+                <span class="contact-label">SEGUÍ LA CONVERSA</span>
+                <span class="contact-value">@hotrack_ <span aria-hidden="true">↗</span></span>
+              </a>
+            </div>
+          </div>
+          <div class="footer-line">
+            <a class="wordmark footer-mark" href="#inicio" aria-label="Hotrack, inicio"><img src="assets/hot-track-logo.png" alt="Hot Track" /></a>
+            <span>Desarrolado por <a href="https://www.instagram.com/jebuu_m/" target="_blank" rel="noreferrer">Jesus Itel Montenegro</a>.</span>
+            <a href="#inicio">VOLVER ARRIBA ↑</a>
+            <span>© 2026 HOTRACK FREESTYLE</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
