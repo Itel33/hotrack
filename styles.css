@@ -27,7 +27,7 @@ button { font: inherit; }
 .site-nav .nav-cta { color: var(--bg); background: var(--lime); padding: 12px 17px; }
 .nav-cta span { margin-left: 10px; }
 .menu-toggle { display: none; }
-.hero { position: relative; min-height: min(810px, 100svh); min-height: max(660px, min(810px, 100svh)); display: flex; align-items: center; overflow: hidden; }
+.hero { position: relative; min-height: max(660px, min(810px, 100svh)); display: flex; align-items: center; overflow: hidden; }
 .hero-image, .hero-shade { position: absolute; inset: 0; }
 .hero-image { background: url("assets/DSC_0134.jpg") center 48% / cover; transform: scale(1.02); }
 .hero-shade { background: linear-gradient(90deg, rgba(8,7,10,.82) 0%, rgba(8,7,10,.48) 56%, rgba(8,7,10,.16) 100%), linear-gradient(0deg, rgba(8,7,10,.56), transparent 42%); }
